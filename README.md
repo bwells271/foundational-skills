@@ -1,6 +1,6 @@
 # Foundational Skills
 
-Three Claude Code skills that build the memory files every AI content system should start with: **who you're talking to**, **where you stand in the market**, and **how you actually sound**.
+Three Claude Code skills that build the memory files every AI system should start with: **who you're talking to**, **where you stand in the market**, and **how you actually sound**.
 
 This is a gift — free to use, free to share, no strings attached.
 
